@@ -1,0 +1,24 @@
+[project]
+name = "learncrewai"
+version = "0.1.0"
+description = "learncrewai using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.12.2"
+]
+
+[project.scripts]
+learncrewai = "learncrewai.main:run"
+run_crew = "learncrewai.main:run"
+train = "learncrewai.main:train"
+replay = "learncrewai.main:replay"
+test = "learncrewai.main:test"
+run_with_trigger = "learncrewai.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
